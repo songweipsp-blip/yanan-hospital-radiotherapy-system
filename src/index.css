@@ -1,10 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=JetBrains+Mono:wght@400;600;700&family=ZCOOL+KuaiLe&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Orbitron", "SF Pro Display", "-apple-system", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --font-title: "ZCOOL KuaiLe", "Orbitron", sans-serif;
+  --font-sans: "Microsoft YaHei", "PingFang SC", sans-serif;
+  --font-mono: "Consolas", monospace;
+  --font-title: "Microsoft YaHei", "PingFang SC", sans-serif;
 }
 
 body {
